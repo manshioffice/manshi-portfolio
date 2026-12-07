@@ -30,7 +30,7 @@ export default function ContactFooter({ onHire, onSeeWork, onHome, onStory, onPr
       <div className="contact-main">
         <p className="contact-availability"><i /> CONTACT · DELHI, INDIA</p>
         <h2>Have a project in mind?<br /><span>Let&apos;s connect.</span></h2>
-        <p className="contact-intro">For enquiries about textile design, prints, styling or the work in this portfolio, contact me at Manshi@nift.ac.in.</p>
+        <p className="contact-intro">For enquiries about textile design, fashion prints, home textiles, modelling or styling, contact me at Manshi@nift.ac.in.</p>
         <div className="contact-actions">
           <button type="button" className="contact-primary" onClick={onHire}>Get in touch <span aria-hidden="true">↗</span></button>
           <button type="button" className="contact-secondary" onClick={onSeeWork}>See my work</button>

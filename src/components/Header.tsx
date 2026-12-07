@@ -5,9 +5,6 @@ type Theme = "morning" | "night";
 type NavTarget = "home" | "textile" | "surface" | "apparel" | "accessories" | "story" | "contact";
 type RopePoint = { x: number; y: number; px: number; py: number; weight: number };
 
-// ─── One-line constant for the nav label under review ────────────────────────
-const WATER_TEXTILE_LABEL = "Water & Textile";
-
 function formatLocalTime(date: Date) {
   const timeStr = new Intl.DateTimeFormat("en-IN", {
     hour: "numeric",
@@ -572,10 +569,10 @@ export default function Header({
 
   const nav: [string, NavTarget][] = [
     ["Home", "home"],
-    [WATER_TEXTILE_LABEL, "textile"],
+    ["Fluidity in Form", "textile"],
     ["Home Textiles", "surface"],
     ["Fashion Prints", "apparel"],
-    ["Styling", "accessories"],
+    ["Modelling & Styling", "accessories"],
     ["My story", "story"],
     ["Contact", "contact"],
   ];

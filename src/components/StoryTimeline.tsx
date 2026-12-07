@@ -2,11 +2,11 @@ import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 
 const chapters = [
-  { period: "2026 · FASHION SHOW", title: "First place in fashion", subtitle: "Fashion show recognition", points: ["Secured 1st place in the fashion show.", "A recognition of work in fashion and design."] },
-  { period: "2025 · SPECTRUM FASHION SHOW", title: "Winner and showstopper", subtitle: "Spectrum Fashion Show", points: ["Secured 1st place.", "Honored as the showstopper."] },
-  { period: "2024–2028 · NIFT DAMAN", title: "Textile Design", subtitle: "National Institute of Fashion Technology, Daman", points: ["Third-year Textile Design student.", "Exploring colour, print, pattern, surface embellishment, texture and technique."] },
-  { period: "2016–2022 · DELHI", title: "Rajkiya Sarvodaya Kanya Vidyalaya", subtitle: "Education", points: ["Studied at Rajkiya Sarvodaya Kanya Vidyalaya, Delhi."] },
-  { period: "PRACTICE · TEXTILE & IMAGE", title: "A hands-on design practice", subtitle: "Skills and interests", points: ["Design development, critical thinking and surface exploration.", "Digital illustration, graphic design, modelling, styling and draping."] },
+  { period: "2026 · FASHION SHOW", title: "First place in fashion", subtitle: "Fashion show commendation", points: ["Secured 1st place, marking another achievement in fashion and design."] },
+  { period: "2025 · SPECTRUM FASHION SHOW", title: "First place and showstopper", subtitle: "Spectrum Fashion Show", points: ["Secured 1st place in the fashion show.", "Honored as the Showstopper."] },
+  { period: "2024–2028 · NIFT DAMAN", title: "Textile Design", subtitle: "National Institute of Fashion Technology, Daman", points: ["Third-year Textile Design student.", "Creating stories through colours, patterns and textures."] },
+  { period: "2016–2022 · DELHI", title: "Rajkiya Sarvodaya Kanya Vidyalaya, Delhi", subtitle: "Education", points: ["Studied at Rajkiya Sarvodaya Kanya Vidyalaya, Delhi."] },
+  { period: "SKILLS", title: "Design and making", subtitle: "Skills listed in the portfolio", points: ["Design development, critical thinking and surface exploration.", "Digital illustration, graphic design, modelling, styling and draping."] },
 ];
 
 type Props = { showTopButton: boolean; onBack: () => void };

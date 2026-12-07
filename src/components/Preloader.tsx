@@ -7,7 +7,7 @@ const cards = [
   { title: "Videsi Nari", tone: "loader-card-surface" },
   { title: "Bagh-E-Hind", tone: "loader-card-apparel" },
   { title: "Echoes of Kanakavathi", tone: "loader-card-craft" },
-  { title: "Textile · Print · Styling", tone: "loader-card-illustration" },
+  { title: "Textile · Fashion Prints · Home Textiles · Styling", tone: "loader-card-illustration" },
 ];
 
 export default function Preloader({ onComplete }: { onComplete: () => void }) {

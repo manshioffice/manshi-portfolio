@@ -3,14 +3,14 @@ import { AnimatePresence, motion, useMotionTemplate, useMotionValue, useSpring }
 
 const CARD_NAME = "Manshi Kholi";
 
-// TODO: Replace these placeholder ratings with Manshi's real values.
 const SKILLS = [
-  { name: "Design development", value: 90 },
-  { name: "Surface exploration", value: 85 },
-  { name: "Digital illustration", value: 85 },
-  { name: "Graphic design", value: 80 },
-  { name: "Modelling · styling · draping", value: 75 },
-] as const;
+  "Design development",
+  "Critical thinking",
+  "Surface exploration",
+  "Digital illustration",
+  "Graphic design",
+  "Modelling, styling, draping",
+];
 
 const SPARKLES = [
   { top: "8%", left: "12%", delay: "0s", size: "7px", dur: "2.4s" },
@@ -193,17 +193,9 @@ export default function AbilityCard({ open, onClose }: { open: boolean; onClose:
                   </div>
                   <div className="ability-divider" />
                   <div className="ability-skills">
-                    {SKILLS.map((skill) => {
-                      const dotCount = skill.name.startsWith("Modelling") ? 8 : 10;
-                      const filledCount = Math.round(skill.value / 100 * dotCount);
-                      return <div className="ability-skill-row" key={skill.name}>
-                        <span className="ability-skill-name">{skill.name}</span>
-                        <span className="ability-skill-meter" aria-label={`${filledCount} of ${dotCount} skill dots`}>
-                          {Array.from({ length: dotCount }, (_, index) => <i key={index} className={index < filledCount ? "is-filled" : ""} />)}
-                        </span>
-                        <strong className="ability-skill-value">{skill.value}</strong>
-                      </div>;
-                    })}
+                    {SKILLS.map((skill) => <div className="ability-skill-row" key={skill}>
+                      <span className="ability-skill-name">{skill}</span>
+                    </div>)}
                   </div>
                   <div className="ability-location">
                     <span><small>based</small><strong>Delhi, India</strong></span>

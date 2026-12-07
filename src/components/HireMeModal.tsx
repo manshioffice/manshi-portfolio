@@ -10,7 +10,7 @@ const steps = [
   { title: "How can I reach you?", label: "Contact details" },
 ];
 const choices: Record<number, string[]> = {
-  0: ["Fluidity in Form · textile and accessories", "Videsi Nari · fashion prints", "Bagh-E-Hind · home textiles", "Echoes of Kanakavathi · styling", "Textile design", "Other enquiry"],
+  0: ["Fluidity in Form · water-inspired textile and accessories", "Videsi Nari · Neo-Mughal Tropicalet", "Bagh-E-Hind · contemporary Indian botanical", "Echoes of Kanakavathi · model and wardrobe styling", "Other enquiry"],
   1: ["A single design", "A small capsule", "A full collection", "Creative direction", "I’m not sure yet"],
   2: ["Within 2 weeks", "2–4 weeks", "1–2 months", "I’m flexible"],
   3: ["Independent maker", "Brand or business", "Studio or team", "Personal project"],

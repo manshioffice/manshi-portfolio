@@ -4,10 +4,9 @@ import { motion, useMotionTemplate, useMotionValue, useSpring } from "framer-mot
 // ─── Role labels (one per nav category, 01–05) ───────────────────────────────
 const roles = [
   "Textile Design",
-  "Surface Pattern",
-  "Model & Stylist",
   "Fashion Prints",
   "Home Textiles",
+  "Model & Styling",
 ] as const;
 
 type CalendarState = { current: number; next: number; flipping: boolean; serial: number };
@@ -49,7 +48,7 @@ function DeskCalendar() {
     <div className="cal calendar-shadow" aria-label={`Role: ${roles[calendar.current]}`}>
       <div className="cal__body">
         {/* Hidden sizer ensures card width tightly hugs the longest role */}
-        <span className="cal__sizer" aria-hidden="true">Surface Pattern</span>
+        <span className="cal__sizer" aria-hidden="true">Model &amp; Styling</span>
         <div className="cal__stand" />
         <div className="cal__stack">
           {/* Under-page (next role, visible behind the flipping leaf) */}
@@ -222,7 +221,7 @@ export default function Hero({
                 transition={{ delay: 0.12 }}
                 className="hero-sub"
               >
-                I am a
+                My work includes
               </motion.p>
 
               <DeskCalendar />
