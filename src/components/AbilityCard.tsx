@@ -211,7 +211,7 @@ export default function AbilityCard({ open, onClose }: { open: boolean; onClose:
                   <span className="ability-back-label">Languages</span>
                   <p>English · Hindi · Marathi · German</p>
                   <span className="ability-back-label">Tools</span>
-                  <p>Photoshop · Illustrator · CapCut<br />Claude · Canva · CorelDRAW</p>
+                  <p>Photoshop · Illustrator · CapCut<br />Claude · Canva · CorelDRAW · Lightroom</p>
                   <a href="https://www.linkedin.com/in/manshi-kholi-172a083a1" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a>
                 </div>
               </article>
